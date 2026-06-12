@@ -1,0 +1,27 @@
+# Godot 4
+.godot/
+
+# Godot generated / cache
+*.import
+*.tmp
+
+# Mono/C# (not used in this GDScript project but safe to ignore)
+.mono/
+*.csproj.user
+
+# Exports / builds (uncomment export_presets.cfg if you want it versioned)
+*.pck
+*.zip
+# export_presets.cfg
+
+# IDE / editor folders
+.vs/
+.vscode/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
