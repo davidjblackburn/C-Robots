@@ -23,7 +23,7 @@ The original used a full C-subset compiler + stack VM (compiler.c/grammar.y/lexa
 
 ## Running
 
-1. Open the folder `C-Robots` in Godot 4.6+ (or use the Godot exe in sibling dir).
+1. Open the folder `C-Robots` in Godot 4.6+.
 2. Main scene is `scenes/Main.tscn`.
 3. Press **START BATTLE**. The 4 classic robots are loaded and will fight.
 4. Watch the arena (right), status, and log. One usually wins; rabbit is weak.
@@ -51,6 +51,11 @@ The `Robot` class (scripts/robot.gd) is the sim + intrins host. Arena (scripts/a
   - `base_controller.gd` - AI base
   - `ai_*.gd` - the four ported sample behaviors
   - `main.gd` - wiring, UI, classic load
+- `crobots-src/`: Full original C source (1985) by Tom Poindexter. Includes the C-subset compiler, virtual machine, classic robot programs (.r files), manual (`docs/crobots_manual.html`), and DOS binaries. Bundled for reference, comparison, and proper attribution. See also the upstream at https://github.com/tpoindex/crobots
+
+## Original source
+
+The complete original CROBOTS source tree is included in this repository under `crobots-src/`. This contains the historical C implementation (compiler + VM + sample robots) released under GPLv2. The Godot port re-implements the game mechanics and sample AIs in GDScript while preserving the core rules and intrinsics from the original.
 
 ## Notes / fidelity
 
