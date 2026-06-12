@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://crobotsarena01"]
+
+[ext_resource type="Script" path="res://scripts/arena.gd" id="1_arena"]
+
+[node name="Arena" type="Node2D"]
+script = ExtResource("1_arena")
+arena_size = Vector2(800, 800)
+scale = Vector2(1, 1)

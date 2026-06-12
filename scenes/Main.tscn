@@ -1,0 +1,97 @@
+[gd_scene load_steps=3 format=3 uid="uid://crobotsmain01"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/Arena.tscn" id="2_arena"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="Arena" parent="." instance=ExtResource("2_arena")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -400.0
+offset_right = 400.0
+offset_bottom = 400.0
+scale = Vector2(1, 1)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+custom_minimum_size = Vector2(240, 0)
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 240.0
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="UI/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "C-ROBOTS
+Godot Port"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 18
+
+[node name="HSeparator" type="HSeparator" parent="UI/Panel/VBox"]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "START BATTLE"
+
+[node name="StopButton" type="Button" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "STOP"
+
+[node name="StatusLabel" type="Label" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "Ready. 4 robots loaded."
+autowrap_mode = 2
+
+[node name="CycleLabel" type="Label" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "Cycles: 0"
+
+[node name="HSeparator2" type="HSeparator" parent="UI/Panel/VBox"]
+layout_mode = 2
+
+[node name="LogLabel" type="Label" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "Log:"
+theme_override_font_sizes/font_size = 12
+
+[node name="Log" type="RichTextLabel" parent="UI/Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+scroll_following = true
+theme_override_font_sizes/normal_font_size = 11
+
+[node name="Footer" type="Label" parent="UI/Panel/VBox"]
+layout_mode = 2
+text = "Classic Crobots (1985) -> Godot
+Tom Poindexter / port"
+theme_override_font_sizes/font_size = 9
+modulate = Color(0.7, 0.7, 0.7, 1)
